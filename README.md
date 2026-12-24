@@ -60,7 +60,7 @@ No activity tracked
 </div>
 
 <!-- IVANCOTACTE:START (QUOTES) -->
-<h3>Watch your actions, they become habits; watch your habits, they become character; watch your character, for it becomes your destiny.</h3>
+<h3>Why compare yourself with others? No one in the entire world can do a better job of being you than you.</h3>
 <!-- IVANCOTACTE:END -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%">
