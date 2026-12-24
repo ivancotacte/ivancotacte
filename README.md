@@ -60,7 +60,7 @@ No activity tracked
 </div>
 
 <!-- IVANCOTACTE:START (QUOTES) -->
-<h3>The moment you doubt whether you can fly, you cease for ever to be able to do it.</h3>
+<h3>Watch your actions, they become habits; watch your habits, they become character; watch your character, for it becomes your destiny.</h3>
 <!-- IVANCOTACTE:END -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%">
