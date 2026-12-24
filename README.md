@@ -60,7 +60,7 @@ No activity tracked
 </div>
 
 <!-- IVANCOTACTE:START (QUOTES) -->
-<h3>What lies behind us and what lies before us are tiny matters compared to what lies within us.</h3>
+<h3>The moment you doubt whether you can fly, you cease for ever to be able to do it.</h3>
 <!-- IVANCOTACTE:END -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%">
